@@ -1,0 +1,32 @@
+.circle-img {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.about{
+    margin-top: 30px;
+}
+
+.navbar{
+    align-items: center;
+}
+
+.skill{
+     margin-top: 30px;
+}
+
+.card{
+    margin: 10px;
+}
+
+#p{
+font-family: serif;
+}
+
+h1{
+    font-family: fantasy;
+}
+
+
